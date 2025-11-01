@@ -5,3 +5,4 @@ httptools
 openai
 python-multipart
 python-dotenv
+jinja2
